@@ -427,3 +427,9 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+# build outputs (Visual Studio / IntelliJ)
+x64/
+out/
+*.exe
+*.class
+desktop.ini
